@@ -4,6 +4,8 @@
 
 作者：資通四勤 121271026 高權伯
 
+- [GitHub Pages 遊戲網址](https://open940112-boop.github.io/breakthrough/)
+- [GitHub 原始碼](https://github.com/open940112-boop/breakthrough)
 
 ## 遊玩方式
 
